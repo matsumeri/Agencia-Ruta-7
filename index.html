@@ -1,117 +1,309 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Agencia Ruta 7 | Marketing Digital y Desarrollo Web</title>
-  <meta name="description" content="Agencia Ruta 7 ofrece desarrollo web, posicionamiento SEO, campañas Meta Ads, pruebas de seguridad y consultoría digital 100% eficiente." />
-  <meta name="keywords" content="Agencia Ruta 7, marketing digital, SEO, Meta Ads, desarrollo web, seguridad web, portafolio" />
+  <title>Desarrollo Web y Marketing Digital en Chile | Agencia Ruta 7</title>
+  <meta name="description" content="Agencia digital en Chile. Creamos sitios web y tiendas online, mejoramos tu posicionamiento SEO y gestionamos campañas en Facebook e Instagram." />
   <meta name="author" content="Agencia Ruta 7" />
   <link rel="canonical" href="https://agenciaruta7.cl/" />
+  <link rel="icon" type="image/png" sizes="96x96" href="img/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CL" />
+  <meta property="og:site_name" content="Agencia Ruta 7" />
+  <meta property="og:title" content="Desarrollo Web y Marketing Digital en Chile | Agencia Ruta 7" />
+  <meta property="og:description" content="Sitios web, tiendas online, SEO y campañas Meta Ads para empresas en Chile." />
+  <meta property="og:url" content="https://agenciaruta7.cl/" />
+  <meta property="og:image" content="https://agenciaruta7.cl/img/ruta7-social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Carretera entre montañas y bosques de la Patagonia" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&amp;family=Source+Sans+3:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Agencia Ruta 7",
-    "description": "Consultoría digital, desarrollo web, SEO, Meta Ads y seguridad para empresas que quieren crecer online.",
-    "url": "https://agenciaruta7.cl",
-    "telephone": "+56993132750",
-    "email": "contacto@agenciaruta7.cl",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Chile"
-    },
-    "sameAs": [
-      "https://www.chilecompra.cl/",
-      "https://www.trebol-it.com/",
-      "https://www.sanluis.cl/",
-      "https://portatilchile.com/",
-      "https://www.dumay.cl/"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://agenciaruta7.cl/#organizacion",
+        "name": "Agencia Ruta 7",
+        "description": "Agencia de desarrollo web y marketing digital que presta servicios en Chile.",
+        "url": "https://agenciaruta7.cl/",
+        "logo": "https://agenciaruta7.cl/img/agenciaruta7.jpg",
+        "telephone": "+56993132750",
+        "email": "contacto@agenciaruta7.cl",
+        "areaServed": { "@type": "Country", "name": "Chile" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://agenciaruta7.cl/#sitio",
+        "url": "https://agenciaruta7.cl/",
+        "name": "Agencia Ruta 7",
+        "inLanguage": "es-CL",
+        "publisher": { "@id": "https://agenciaruta7.cl/#organizacion" }
+      }
     ]
   }
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#home" aria-label="Agencia Ruta 7">
-        <img src="img/agenciaruta7.jpg" alt="Logo Agencia Ruta 7" class="logo" />
+        <span class="brand-logo"><img src="img/agenciaruta7.jpg" width="320" height="320" alt="" /></span><span>Agencia Ruta 7</span>
       </a>
-      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <button class="menu-toggle" type="button" aria-controls="menu-principal" aria-label="Abrir menú" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
-      <nav class="main-nav" aria-label="Menú principal">
-        <a href="#servicios">Servicios</a>
-        <a href="#metodologia">Fases</a>
-        <a href="#portafolio">Portafolio</a>
-        <a href="#planes">Planes</a>
-        <a href="#contacto">Contacto</a>
+      <nav class="main-nav" id="menu-principal" aria-label="Menú principal">
+        <a href="#servicios">Soluciones</a>
+        <a href="#sectores">Sectores</a>
+        <a href="#portafolio">Proyectos</a>
+        <a href="#metodologia">Proceso</a>
+        <a href="#recursos">Recursos</a>
+        <a class="nav-cta" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section id="home" class="hero section-hero">
+  <main id="contenido" tabindex="-1">
+    <section id="home" class="hero">
+      <div class="hero-image">
+        <picture>
+          <source type="image/webp" srcset="img/carretera-austral-768.webp 768w, img/carretera-austral.webp 1536w" sizes="100vw" />
+          <img src="img/carretera-austral.jpg" alt="" width="1536" height="1024" fetchpriority="high" />
+        </picture>
+      </div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Marketing digital integral</p>
-          <h1>Agencia Ruta 7</h1>
-          <p class="hero-text">Desarrollamos presencia digital profesional y campañas estratégicas con foco en SEO, seguridad y resultados reales.</p>
+          <p class="eyebrow">Agencia digital en Chile</p>
+          <h1>Desarrollo web y <em>marketing digital.</em></h1>
+          <p class="hero-text">Creamos sitios web y tiendas online para empresas en Chile. Si ya tienes un sitio, te ayudamos a atraer clientes con SEO y campañas en Facebook e Instagram.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://wa.me/56993132750?text=Hola%20Agencia%20Ruta%207%2C%20quiero%20más%20información">Contacto por WhatsApp</a>
-            <a class="btn btn-secondary" href="#portafolio">Ver portafolio</a>
-          </div>
-        </div>
-        <div class="hero-image">
-          <div class="hero-card">
-            <strong>Soluciones para:</strong>
-            <ul>
-              <li>SEO local y orgánico</li>
-              <li>Campañas Meta Ads</li>
-              <li>Desarrollo web moderno</li>
-              <li>Pruebas de seguridad</li>
-            </ul>
+            <a class="btn btn-primary" href="#diagnostico">Encuentra tu próximo paso <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-secondary" href="#portafolio">Ver proyectos <span aria-hidden="true">↓</span></a>
           </div>
         </div>
       </div>
     </section>
 
+    <section id="diagnostico" class="section project-finder" aria-labelledby="diagnostico-titulo">
+      <div class="container finder-layout">
+        <div class="finder-intro">
+          <p class="eyebrow">Diagnóstico digital</p>
+          <h2 id="diagnostico-titulo">¿Por dónde conviene empezar?</h2>
+          <p>Elige tu objetivo y cuéntanos en qué etapa estás. Te sugerimos qué revisar primero para avanzar.</p>
+          <a class="service-link" href="#servicios">Explorar todas las soluciones <span aria-hidden="true">→</span></a>
+        </div>
+        <form id="project-finder" class="finder-form" hidden>
+          <fieldset>
+            <legend>¿Qué quieres conseguir?</legend>
+            <div class="finder-options">
+              <label><input type="radio" name="goal" value="website" required /> Publicar o renovar mi sitio</label>
+              <label><input type="radio" name="goal" value="leads" /> Recibir más consultas</label>
+              <label><input type="radio" name="goal" value="store" /> Vender por internet</label>
+              <label><input type="radio" name="goal" value="automation" /> Ahorrar tiempo con automatización</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>¿En qué etapa estás?</legend>
+            <div class="finder-options">
+              <label><input type="radio" name="stage" value="starting" required /> Estoy empezando</label>
+              <label><input type="radio" name="stage" value="online" /> Ya tengo presencia digital</label>
+            </div>
+          </fieldset>
+          <button class="btn btn-primary" type="submit">Ver mi próximo paso <span aria-hidden="true">→</span></button>
+          <div class="finder-result" id="finder-result" hidden>
+            <h3 id="finder-title" tabindex="-1"></h3>
+            <p id="finder-description"></p>
+            <div class="finder-result-actions">
+              <a class="service-link" id="finder-guide">Leer la guía <span aria-hidden="true">→</span></a>
+              <a class="btn btn-secondary" id="finder-contact" href="#contacto">Preparar mi consulta <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
     <section id="servicios" class="section services">
-      <div class="container">
+      <div class="container services-layout">
         <div class="section-header">
-          <span class="eyebrow">Nuestros servicios</span>
-          <h2>Servicios 100% eficientes para tu crecimiento digital</h2>
+          <span class="eyebrow">Soluciones</span>
+          <h2>Soluciones para tu <em>negocio.</em></h2>
         </div>
         <div class="service-grid">
           <article class="service-card">
-            <h3>Desarrollo Web</h3>
-            <p>Creación de sitios responsivos, rápidos y fáciles de administrar, con experiencia de usuario moderna y rendimiento optimizado.</p>
+            <h3 class="service-title"><svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M7 8h34v13M41 32v8H7V8m0 10h34M12 13h2m4 0h2M18 24l-5 5 5 5m8-10 5 5-5 5"/><path class="accent" d="M34 25h7v7m0-7-7 7"/></svg><span>Desarrollo Web</span></h3>
+            <div class="service-description"><p>Creación de sitios responsivos, rápidos y fáciles de administrar, con experiencia de usuario moderna y rendimiento optimizado.</p>
+              <div class="service-actions">
+                <a class="service-link service-guide" href="servicios/desarrollo-web/index.html">Guía de desarrollo web <span class="guide-chevron" aria-hidden="true"></span></a>
+                <details><summary>Ver alcance</summary><ul><li>Sitios corporativos y landing pages</li><li>Diseño adaptable</li><li>Optimización de carga</li></ul></details>
+              </div>
+            </div>
           </article>
           <article class="service-card">
-            <h3>Posicionamiento SEO</h3>
-            <p>Auditorías técnicas, contenido optimizado y estrategias de visibilidad para aparecer en búsquedas relevantes y atraer clientes.</p>
+            <h3 class="service-title"><svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="21" cy="21" r="13"/><path d="m31 31 10 10"/><path class="accent" d="M17 25v-5m4 5V16m4 9v-7"/></svg><span>Posicionamiento SEO</span></h3>
+            <div class="service-description"><p>Auditorías técnicas, contenido optimizado y estrategias de visibilidad para aparecer en búsquedas relevantes y atraer clientes.</p>
+              <div class="service-actions">
+                <a class="service-link service-guide" href="servicios/posicionamiento-seo/index.html">Guía de SEO <span class="guide-chevron" aria-hidden="true"></span></a>
+                <details><summary>Ver alcance</summary><ul><li>Auditoría técnica</li><li>Plan de contenidos</li><li>SEO local</li></ul></details>
+              </div>
+            </div>
           </article>
           <article class="service-card">
-            <h3>Meta Ads y Social Ads</h3>
-            <p>Planes efectivos de anuncios en Facebook e Instagram para captar audiencia y escalar ventas con un presupuesto inteligente.</p>
+            <h3 class="service-title"><svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M11 22v8h9l14 7V15l-14 7h-9zm5 8 3 9h6l-3-8"/><path class="accent" d="m39 15 5-4m-5 15h6m-6 10 5 4"/></svg><span>Meta Ads y Social Ads</span></h3>
+            <div class="service-description"><p>Configuramos, medimos y ajustamos campañas en Facebook e Instagram según tus objetivos y presupuesto.</p>
+              <div class="service-actions">
+                <a class="service-link service-guide" href="servicios/meta-ads/index.html">Guía de Meta Ads <span class="guide-chevron" aria-hidden="true"></span></a>
+                <details><summary>Ver alcance</summary><ul><li>Segmentación de audiencias</li><li>Configuración de campañas</li><li>Seguimiento de resultados</li></ul></details>
+              </div>
+            </div>
           </article>
           <article class="service-card">
-            <h3>Tiendas Virtuales</h3>
-            <p>Diseño y desarrollo de e-commerce atractivos, seguros y optimizados para convertir visitantes en clientes.</p>
+            <h3 class="service-title"><svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="m8 18 16-8 16 8-16 8-16-8zm0 0v16l16 8 16-8V18m-16 8v16"/><path class="accent" d="m16 14 16 8v8l5-2"/></svg><span>Tiendas Virtuales</span></h3>
+            <div class="service-description"><p>Diseño y desarrollo de e-commerce atractivos, seguros y optimizados para convertir visitantes en clientes.</p>
+              <div class="service-actions">
+                <a class="service-link service-guide" href="servicios/tiendas-online/index.html">Guía de tiendas online <span class="guide-chevron" aria-hidden="true"></span></a>
+                <details><summary>Ver alcance</summary><ul><li>Catálogo digital</li><li>Diseño de fichas de producto</li><li>Optimización del proceso de compra</li></ul></details>
+              </div>
+            </div>
+          </article>
+          <article class="service-card" id="portales-educativos"><h3 class="service-title"><svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 15c-4-4-10-6-17-5v24c7-1 13 1 17 5 4-4 10-6 17-5V10c-7-1-13 1-17 5zm0 0v24M12 18c3 0 5 1 7 2m-7 5c3 0 5 1 7 2"/><path class="accent" d="M30 13v12l3-2 3 2V11"/></svg><span>Portales Educativos</span></h3>
+            <div class="service-description"><p>Plataformas educativas desarrolladas para cursos online, capacitación interna y gestión de contenidos académicos.</p>
+              <div class="service-actions">
+                <a class="service-link service-guide" href="servicios/portales-educativos/index.html">Guía de portales educativos <span class="guide-chevron" aria-hidden="true"></span></a>
+                <details><summary>Ver alcance</summary><ul><li>Estructura de cursos</li><li>Gestión de contenidos</li><li>Experiencia de estudiantes</li></ul></details>
+              </div>
+            </div>
           </article>
           <article class="service-card">
-            <h3>Portales Educativos</h3>
-            <p>Plataformas educativas desarrolladas para cursos online, capacitación interna y gestión de contenidos académicos.</p>
-          </article>
-          <article class="service-card">
-            <h3>Pruebas de seguridad</h3>
-            <p>Revisión de riesgos, protección contra vulnerabilidades y recomendaciones para mantener tu sitio seguro y estable.</p>
+            <h3 class="service-title"><svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 6c5 4 10 6 16 7v10c0 8-6 15-16 19-10-4-16-11-16-19V13c6-1 11-3 16-7z"/><path class="accent" d="m16 23 5 5 11-11"/></svg><span>Pruebas de seguridad</span></h3>
+            <div class="service-description"><p>Revisión de riesgos, protección contra vulnerabilidades y recomendaciones para mantener tu sitio seguro y estable.</p>
+              <div class="service-actions">
+                <a class="service-link service-guide" href="servicios/seguridad-web/index.html">Guía de seguridad web <span class="guide-chevron" aria-hidden="true"></span></a>
+                <details><summary>Ver alcance</summary><ul><li>Revisión de configuración</li><li>Evaluación de riesgos</li><li>Recomendaciones de mitigación</li></ul></details>
+              </div>
+            </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="sectores" class="section sectors">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Sectores</p>
+          <h2>Distintas audiencias, <em>distintos desafíos.</em></h2>
+        </div>
+        <div class="sector-grid">
+          <article><h3>Comercio y retail</h3><p>Catálogos claros, tiendas fáciles de usar y campañas para atraer compradores.</p><a href="servicios/tiendas-online/index.html">Explorar tiendas online <span aria-hidden="true">↗</span></a></article>
+          <article><h3>Servicios B2B</h3><p>Sitios corporativos que explican tu propuesta y facilitan las consultas comerciales.</p><a href="servicios/desarrollo-web/index.html">Ver soluciones web <span aria-hidden="true">↗</span></a></article>
+          <article><h3>Educación</h3><p>Portales para organizar contenidos, cursos y recursos de capacitación.</p><a href="servicios/portales-educativos/index.html">Ver portales educativos <span aria-hidden="true">↗</span></a></article>
+          <article><h3>Sector público</h3><p>Presencia institucional con información clara y una navegación accesible.</p><a href="proyectos/chilecompra/index.html">Ver proyecto ChileCompra <span aria-hidden="true">↗</span></a></article>
+        </div>
+      </div>
+    </section>
+    <section id="portafolio" class="section portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Portafolio</span>
+          <h2>Proyectos <em>seleccionados.</em></h2>
+        </div>
+        <div class="portfolio-grid">
+          <article class="portfolio-card portfolio-featured">
+            <figure class="portfolio-media">
+              <img src="img/chilecompra.jpg" alt="" loading="lazy" decoding="async" />
+            </figure><div class="portfolio-copy">
+            <h3>ChileCompra</h3>
+            <p>Gestión de presencia digital y posicionamiento estratégico para un portal público clave de compras.</p>
+            <a href="proyectos/chilecompra/index.html">Ver proyecto ChileCompra <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <figure class="portfolio-media">
+              <img src="img/trebolit.jpg" alt="" loading="lazy" decoding="async" />
+            </figure>
+            <h3>Trebol.IT</h3>
+            <p>Implementación de branding digital y campañas para posicionar servicios tecnológicos en el mercado.</p>
+            <a href="proyectos/trebol-it/index.html">Ver proyecto Trébol.IT <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="portfolio-card">
+            <figure class="portfolio-media">
+              <img src="img/menajesanluis.png" alt="" loading="lazy" decoding="async" />
+            </figure>
+            <h3>San Luis</h3>
+            <p>Optimización de mercado y diseño web para una empresa con presencia comercial en crecimiento.</p>
+            <a href="proyectos/san-luis/index.html">Ver proyecto San Luis <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="portfolio-card">
+            <figure class="portfolio-media">
+              <img src="img/portatilchile.webp" alt="" loading="lazy" decoding="async" />
+            </figure>
+            <h3>PortatilChile</h3>
+            <p>Desarrollo y estrategias de conversión para una tienda electrónica con enfoque en tecnología.</p>
+            <a href="proyectos/portatilchile/index.html">Ver proyecto PortatilChile <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="portfolio-card">
+            <figure class="portfolio-media">
+              <img src="img/dumay.jpg" alt="" loading="lazy" decoding="async" />
+            </figure>
+            <h3>Dumay</h3>
+            <p>Diseño y posicionamiento digital profesional para una marca con presencia premium.</p>
+            <a href="proyectos/dumay/index.html">Ver proyecto Dumay <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos" class="section resources" aria-labelledby="recursos-titulo">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Recursos</p>
+          <h2 id="recursos-titulo">Ideas para mejorar tu presencia digital</h2>
+        </div>
+        <div class="resource-grid">
+          <article class="resource-card">
+            <p class="eyebrow">Rendimiento web</p>
+            <h3><a href="recursos/tu-web-lenta-en-celular/index.html">¿Tu web se siente lenta en celular? Haz estas tres pruebas <span aria-hidden="true">↗</span></a></h3>
+            <p>Detecta problemas de carga, respuesta y estabilidad antes de decidir qué optimizar.</p>
+          </article>
+          <article class="resource-card">
+            <p class="eyebrow">SEO</p>
+            <h3><a href="recursos/por-que-tu-web-no-aparece-en-google/index.html">¿Tu sitio no aparece en Google? Parte por este diagnóstico <span aria-hidden="true">↗</span></a></h3>
+            <p>Usa Search Console para distinguir entre un problema de indexación y uno de visibilidad.</p>
+          </article>
+          <article class="resource-card">
+            <p class="eyebrow">Publicidad digital</p>
+            <h3><a href="recursos/antes-de-invertir-en-meta-ads/index.html">Antes de invertir en Meta Ads, define qué cuenta como resultado <span aria-hidden="true">↗</span></a></h3>
+            <p>Una guía para elegir el objetivo, preparar el destino y saber qué medir en tu primera campaña.</p>
+          </article>
+          <article class="resource-card">
+            <p class="eyebrow">IA y automatización</p>
+            <h3><a href="recursos/automatizacion-con-ia/index.html">¿Qué tareas vale la pena automatizar con IA? <span aria-hidden="true">↗</span></a></h3>
+            <p>Identifica una tarea repetitiva, elige una prueba pequeña y decide cómo medir si te ahorra tiempo.</p>
+          </article>
+        </div>
+        <aside class="tiktok-resources" aria-labelledby="tiktok-titulo">
+          <div>
+            <h3 id="tiktok-titulo">Ruta 7 en TikTok</h3>
+            <p>Videos y publicaciones de @agencia.ruta.7.</p>
+          </div>
+          <div class="tiktok-actions">
+            <button type="button" class="btn btn-primary" id="tiktok-load" aria-controls="tiktok-feed" hidden>Cargar publicaciones</button>
+            <a class="btn btn-secondary" href="https://www.tiktok.com/@agencia.ruta.7">Abrir perfil <span aria-hidden="true">↗</span></a>
+          </div>
+          <div id="tiktok-feed" hidden>
+            <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@agencia.ruta.7" data-unique-id="agencia.ruta.7" data-embed-type="creator">
+              <section><a href="https://www.tiktok.com/@agencia.ruta.7">@agencia.ruta.7 en TikTok</a></section>
+            </blockquote>
+          </div>
+          <p class="tiktok-status" id="tiktok-status" role="status" hidden></p>
+        </aside>
       </div>
     </section>
 
@@ -119,7 +311,7 @@
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Metodología</span>
-          <h2>Fases del servicio</h2>
+          <h2>Así trabajamos contigo</h2>
         </div>
         <div class="timeline-grid">
           <article class="timeline-card">
@@ -129,7 +321,7 @@
           </article>
           <article class="timeline-card">
             <span class="timeline-step">02</span>
-            <h3>Toma de ideas</h3>
+            <h3>Propuesta</h3>
             <p>Generamos propuestas creativas, estructuras de contenido y mensajes que conectan con tu audiencia de forma estratégica.</p>
           </article>
           <article class="timeline-card">
@@ -146,88 +338,38 @@
       </div>
     </section>
 
-    <section id="portafolio" class="section portfolio">
+    <section id="planes" class="section campaign-goals" aria-labelledby="campaign-goals-title">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow">Portafolio</span>
-          <h2>Trabajos destacados</h2>
+          <p class="eyebrow">Campañas en Facebook e Instagram</p>
+          <h2 id="campaign-goals-title">¿Qué quieres lograr con tus campañas?</h2>
         </div>
-        <div class="portfolio-grid">
-          <article class="portfolio-card">
-            <figure class="portfolio-media">
-              <img src="img/chilecompra.jpg" alt="ChileCompra" />
-            </figure>
-            <h3>ChileCompra</h3>
-            <p>Gestión de presencia digital y posicionamiento estratégico para un portal público clave de compras.</p>
-            <a href="https://www.chilecompra.cl/" target="_blank" rel="noopener">Visitar sitio</a>
+        <div class="campaign-goal-list">
+          <article class="campaign-goal">
+            <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path d="M12 39V9m0 3h23l-6 7 6 7H12"/><path class="accent" d="M8 39h11"/>
+            </svg>
+            <h3>Lanzar mi primera campaña</h3>
+            <p>Si estás empezando, definimos a quién quieres llegar, qué ofrecer y cómo medir el resultado.</p>
           </article>
-          <article class="portfolio-card">
-            <figure class="portfolio-media">
-              <img src="img/trebolit.jpg" alt="Trebol.IT" />
-            </figure>
-            <h3>Trebol.IT</h3>
-            <p>Implementación de branding digital y campañas para posicionar servicios tecnológicos en el mercado.</p>
-            <a href="https://www.trebol-it.com/" target="_blank" rel="noopener">Visitar sitio</a>
+          <article class="campaign-goal">
+            <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path d="M8 12h32v23H22l-9 6v-6H8z"/><path class="accent" d="M16 23h16"/>
+            </svg>
+            <h3>Conseguir más consultas</h3>
+            <p>Si vendes por cotización, enfocamos la campaña en generar conversaciones y medir cuántas avanzan a una propuesta.</p>
           </article>
-          <article class="portfolio-card">
-            <figure class="portfolio-media">
-              <img src="img/menajesanluis.png" alt="San Luis" />
-            </figure>
-            <h3>San Luis</h3>
-            <p>Optimización de mercado y diseño web para una empresa con presencia comercial en crecimiento.</p>
-            <a href="https://www.sanluis.cl/" target="_blank" rel="noopener">Visitar sitio</a>
-          </article>
-          <article class="portfolio-card">
-            <figure class="portfolio-media">
-              <img src="img/portatilchile.webp" alt="PortatilChile" />
-            </figure>
-            <h3>PortatilChile</h3>
-            <p>Desarrollo y estrategias de conversión para una tienda electrónica con enfoque en tecnología.</p>
-            <a href="https://portatilchile.com/" target="_blank" rel="noopener">Visitar sitio</a>
-          </article>
-          <article class="portfolio-card">
-            <figure class="portfolio-media">
-              <img src="img/dumay.jpg" alt="Dumay" />
-            </figure>
-            <h3>Dumay</h3>
-            <p>Diseño y posicionamiento digital profesional para una marca con presencia premium.</p>
-            <a href="https://www.dumay.cl/" target="_blank" rel="noopener">Visitar sitio</a>
+          <article class="campaign-goal">
+            <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path d="M9 9v30h30"/><path class="accent" d="m15 31 8-9 6 3 10-12m-8 0h8v8"/>
+            </svg>
+            <h3>Mejorar campañas activas</h3>
+            <p>Si ya inviertes en anuncios, revisamos qué está funcionando y qué conviene ajustar en tus anuncios, audiencias y presupuesto.</p>
           </article>
         </div>
-      </div>
-    </section>
-
-    <section id="planes" class="section plans">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Planes Meta Ads</span>
-          <h2>Planes estratégicos para campañas en Facebook e Instagram</h2>
-        </div>
-        <div class="plan-grid">
-          <article class="plan-card">
-            <h3>Plan Inicial</h3>
-            <ul>
-              <li>Análisis de audiencia</li>
-              <li>Configuración de campañas</li>
-              <li>Optimización semanal</li>
-            </ul>
-          </article>
-          <article class="plan-card plan-featured">
-            <h3>Plan Profesional</h3>
-            <ul>
-              <li>Campañas de conversión</li>
-              <li>Remarketing y crecimiento de seguidores</li>
-              <li>Reportes mensuales</li>
-            </ul>
-          </article>
-          <article class="plan-card">
-            <h3>Plan Premium</h3>
-            <ul>
-              <li>Estrategia completa de embudo</li>
-              <li>Creativos publicitarios y pruebas A/B</li>
-              <li>Monitoreo avanzado</li>
-            </ul>
-          </article>
+        <div class="campaign-goal-actions">
+          <a class="btn btn-primary" href="#contacto">Cuéntanos tu objetivo <span aria-hidden="true">↗</span></a>
+          <a class="service-link" href="recursos/antes-de-invertir-en-meta-ads/index.html">Leer la guía antes de invertir <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -257,15 +399,28 @@
       </div>
     </section>
 
+    <section class="section faq" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div>
+          <p class="eyebrow">Antes de empezar</p>
+          <h2 id="faq-heading">Preguntas <em>frecuentes.</em></h2>
+        </div>
+        <div class="faq-list">
+          <details><summary>¿Puedo mejorar un sitio que ya está publicado?</summary><p>Sí. Podemos partir por revisar su estructura, velocidad, SEO o seguridad, según la prioridad de tu proyecto.</p></details>
+          <details><summary>¿Qué información necesitan para cotizar?</summary><p>Cuéntanos el objetivo, si tienes un sitio activo y qué necesitas resolver. Con esa información podemos definir el alcance y los siguientes pasos.</p></details>
+          <details><summary>¿Puedo contratar solo SEO o campañas?</summary><p>Sí. Puedes consultar por un servicio específico o combinarlo con desarrollo web según tus objetivos.</p></details>
+        </div>
+      </div>
+    </section>
     <section id="contacto" class="section contact">
       <div class="container contact-grid">
         <div class="contact-copy">
           <span class="eyebrow">Contacto</span>
-          <h2>Listos para impulsar tu marca en línea</h2>
+          <h2>Cuéntanos sobre <em>tu proyecto.</em></h2>
           <p>Escríbenos por WhatsApp o correo electrónico para recibir una propuesta hecha a la medida de tu negocio.</p>
           <div class="contact-blocks">
             <a class="contact-card whatsapp" href="https://wa.me/56993132750?text=Hola%20Agencia%20Ruta%207%2C%20quiero%20una%20propuesta" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.2 13.8c-.3-.1-1.8-.9-2.1-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.8.0c-.3-.2-1.4-.5-2.6-1.6-1-1-.9-1.4-.9-1.5 0-.1 0-.4.1-.6.1-.2.7-1 1-1.1.3-.1.6-.2.8-.2.3 0 .6 0 .9 0 .3 0 .5.1.8.2.2.1.4.3.5.4.2.2.2.4.1.7-.1.2-.4.6-.5.8-.1.2-.2.3-.2.5s.0.4.3.7c.3.3.6.6 1.1.9.4.3.7.4 1.1.4.3 0 .5-.1.7-.1.2 0 .3-.1.4-.1.1 0 .3.1.5.2.2.1.5.2.7.3s.4.3.7.6c.2.3.6.7.7.9.1.2.2.4.2.5 0 .1 0 .3-.1.4s-.1.2-.2.3c-.1.1-.4.3-.8.5-.4.2-1.1.4-1.5.4-.4 0-.7-.1-1-.2z"/></svg>
+              <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.1 17.4 4 21l3.8-1A8.8 8.8 0 1 0 5.1 17.4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path fill="currentColor" d="M9.2 7.4h.7l1.2 2.5-.9 1a7.3 7.3 0 0 0 3 2.9l1-.9 2.5 1.2v.7c0 1-.9 1.8-2.1 1.8-3.4 0-7.2-3.8-7.2-7.1 0-1.2.8-2.1 1.8-2.1Z"/></svg>
               <div>
                 <span>WhatsApp</span>
                 <strong>+56 9 9313 2750</strong>
@@ -280,12 +435,25 @@
             </a>
           </div>
         </div>
-        <div class="contact-info">
-          <div class="info-box">
-            <h3>Agencia Ruta 7</h3>
-            <p>Transformamos tu negocio en un proyecto digital atractivo, seguro y bien posicionado.</p>
-          </div>
-        </div>
+        <form class="brief" id="brief" hidden>
+          <h3>Prepara tu consulta</h3>
+          <label for="brief-service">¿En qué te podemos ayudar?</label>
+          <select id="brief-service" name="service" required>
+            <option value="">Selecciona una solución</option>
+            <option>Desarrollo web</option>
+            <option>SEO</option>
+            <option>Campañas Meta Ads</option>
+            <option>Tienda virtual</option>
+            <option>Portal educativo</option>
+            <option>Seguridad web</option>
+            <option>IA y automatización</option>
+            <option>Otra consulta</option>
+          </select>
+          <label for="brief-message">Cuéntanos qué necesitas</label>
+          <textarea id="brief-message" name="message" rows="4" required maxlength="1000"></textarea>
+          <p class="brief-note">Podrás revisar tu mensaje en WhatsApp antes de enviarlo.</p>
+          <button class="btn btn-primary" type="submit"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.1 17.4 4 21l3.8-1A8.8 8.8 0 1 0 5.1 17.4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path fill="currentColor" d="M9.2 7.4h.7l1.2 2.5-.9 1a7.3 7.3 0 0 0 3 2.9l1-.9 2.5 1.2v.7c0 1-.9 1.8-2.1 1.8-3.4 0-7.2-3.8-7.2-7.1 0-1.2.8-2.1 1.8-2.1Z"/></svg> Continuar en WhatsApp</button>
+        </form>
       </div>
     </section>
   </main>
@@ -293,10 +461,19 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© <span id="current-year"></span> Agencia Ruta 7. Todos los derechos reservados.</p>
-      <p>Dominio: agenciaruta7.cl</p>
+      <nav class="footer-nav" aria-label="Navegación del pie">
+        <a href="#servicios">Soluciones</a>
+        <a href="#portafolio">Proyectos</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#planes">Campañas</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#home">Inicio <span aria-hidden="true">↑</span></a>
+      </nav>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/project-finder.js" defer></script>
+  <script src="js/sticky-header.js" defer></script>
 </body>
 </html>
